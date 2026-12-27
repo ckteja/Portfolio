@@ -99,7 +99,29 @@
   </dl></div>
 </section>
 
-<section class="band" id="work">
+<section class="band fit" id="fit">
+  <div class="wrap">
+    <h2>What are you hiring for?</h2>
+    <div class="fit-in">
+      <div><div class="fit-tabs"><a href="#fit-cv" id="tab-cv">Computer vision</a><a href="#fit-video" id="tab-video">Video and deep learning research</a><a href="#fit-edge" id="tab-edge">Edge AI and embedded</a><a href="#fit-platform" id="tab-platform">ML platform and backend</a><a href="#fit-thesis" id="tab-thesis">A Master's thesis</a></div>
+      <p class="fit-foot">Based in Passau, open to all of Germany. English C2, German A2 and working toward B1.</p></div>
+      <div class="fit-panels">
+        <section id="fit-cv" aria-labelledby="tab-cv"><h3>Computer vision</h3><ul><li><strong>Built one pipeline from SAM, YOLO and ViT, and taught it new objects from 5 to 10 photos</strong><a href="few-shot-object-counter.html">Object counter case study</a></li><li><strong>Trained a YOLOv5 detector on a custom dataset of 13 animal classes</strong><a href="edge-detection.html">Jetson case study</a></li><li><strong>Published real-time tracking with YOLO-NAS and DeepSORT</strong><a href="https://ieeexplore.ieee.org/document/10394864/" target="_blank" rel="noopener">IEEE ICECA 2023</a></li></ul>
+          <a class="btn solid" href="mailto:chandrakiranteja@gmail.com?subject=Computer%20vision">Email me about a computer vision role</a></section>
+        <section id="fit-video" aria-labelledby="tab-video"><h3>Video and deep learning research</h3><ul><li><strong>Reached 93.75% on UCF-101 and 87.5% on Kinetics with a DenseNet-Transformer</strong><a href="densenet-transformer.html">Thesis case study</a></li><li><strong>Added attention to an LRCN for long surveillance footage</strong><a href="https://ieeexplore.ieee.org/document/10469119/" target="_blank" rel="noopener">IEEE ICAECT 2024</a></li><li><strong>Three peer-reviewed IEEE papers in three years</strong><a href="#research">All publications</a></li></ul>
+          <a class="btn solid" href="mailto:chandrakiranteja@gmail.com?subject=Video%20and%20deep%20learning%20research">Email me about a research role</a></section>
+        <section id="fit-edge" aria-labelledby="tab-edge"><h3>Edge AI and embedded</h3><ul><li><strong>Ran a detector on a Jetson Nano with no server and no network</strong><a href="edge-detection.html">Jetson case study</a></li><li><strong>Wrote the ESP32-S3 firmware for sensor nodes that keep recording through outages</strong><a href="#venture">i-Brick</a></li><li><strong>Tested the published tracking pipeline on a Jetson Nano</strong><a href="https://ieeexplore.ieee.org/document/10394864/" target="_blank" rel="noopener">IEEE ICECA 2023</a></li></ul>
+          <a class="btn solid" href="mailto:chandrakiranteja@gmail.com?subject=Edge%20AI%20and%20embedded">Email me about an edge AI role</a></section>
+        <section id="fit-platform" aria-labelledby="tab-platform"><h3>ML platform and backend</h3><ul><li><strong>Built the ingestion and analysis backend of i-Brick in FastAPI, PostgreSQL and Docker</strong><a href="#venture">i-Brick</a></li><li><strong>Backed it with more than 1,000 automated tests</strong><a href="#venture">i-Brick</a></li><li><strong>Monitored a live inference pipeline with Prometheus and Grafana</strong><a href="few-shot-object-counter.html">Object counter case study</a></li></ul>
+          <a class="btn solid" href="mailto:chandrakiranteja@gmail.com?subject=ML%20platform%20and%20backend">Email me about an ML engineering role</a></section>
+        <section id="fit-thesis" aria-labelledby="tab-thesis"><h3>A Master's thesis</h3><ul><li><strong>Turned a Bachelor thesis into a peer-reviewed IEEE paper</strong><a href="https://ieeexplore.ieee.org/document/10958937/" target="_blank" rel="noopener">IEEE ICAECT 2025</a></li><li><strong>Studying AI Engineering at Universität Passau, with deep learning, generative AI and responsible ML</strong><a href="#experience">Education</a></li><li><strong>Most interested in video understanding, few-shot learning and models on small hardware</strong><a href="#about">About me</a></li></ul>
+          <a class="btn solid" href="mailto:chandrakiranteja@gmail.com?subject=Master%27s%20thesis">Email me about a Master's thesis</a></section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band work" id="work">
   <div class="wrap">
     <div class="split" id="venture">
       <div>
@@ -114,6 +136,7 @@
         <h3>With the room at 72%, the wall surface was already at 81%</h3>
         <svg id="wall" role="img" aria-label="Humidity over five and a half hours. Two hours in, the wall is wetted: room air reads 72 per cent while the wall surface is at 81 per cent, over the 80 per cent mould limit. The wall stays over the limit for longer than the room air does."></svg>
         <p class="now" id="wallNow">At 2 h 00 min: room 72%, wall surface 81%, over the limit.</p>
+        <div class="scrub" hidden><button class="btn" type="button" id="wallPlay">Replay the test</button><input type="range" id="wallAt" min="0" step="1" aria-label="Time in the test"></div>
         <figcaption>Recorded wetting test on one instrumented wall, 4 April 2026, 4,054 readings. Room air is measured; the wall surface is modelled from it, and the product labels it that way.</figcaption>
       </figure>
     </div>
@@ -136,11 +159,8 @@
 
     <article class="proj split flip gap2">
       <figure>
-        <div class="panel tint"><div class="teach">
-          <div class="given"><svg viewBox="0 0 160 112" aria-hidden="true" style="background:#e4e6eb"><rect width="160" height="112" fill="#e4e6eb"/><ellipse cx="80" cy="96" rx="46" ry="6" fill="#000" opacity=".16"/><g transform="translate(80 96) rotate(0) scale(0.92)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#474b58" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#5f6473"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#474b58"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#474b58" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg><svg viewBox="0 0 160 112" aria-hidden="true" style="background:#b9bcc6"><rect width="160" height="112" fill="#b9bcc6"/><ellipse cx="78" cy="98" rx="46" ry="6" fill="#000" opacity=".16"/><g transform="translate(78 98) rotate(-9) scale(0.8)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#cdd0d8" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#fff"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#cdd0d8"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#cdd0d8" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg><svg viewBox="0 0 160 112" aria-hidden="true" style="background:#dfe1e6"><rect width="160" height="112" fill="#dfe1e6"/><ellipse cx="84" cy="100" rx="46" ry="6" fill="#000" opacity=".16"/><g transform="translate(84 100) rotate(0) scale(1.05)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#000" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#11131c"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#000"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#000" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg><svg viewBox="0 0 160 112" aria-hidden="true" style="background:#f4f4f5"><rect width="160" height="112" fill="#f4f4f5"/><ellipse cx="76" cy="92" rx="46" ry="6" fill="#000" opacity=".16"/><g transform="translate(76 92) rotate(7) scale(0.68)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#7b8090" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#9a9fae"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#7b8090"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#7b8090" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg><svg viewBox="0 0 160 112" aria-hidden="true" style="background:#3b3f4d"><rect width="160" height="112" fill="#3b3f4d"/><ellipse cx="80" cy="102" rx="46" ry="6" fill="#000" opacity=".16"/><g transform="translate(80 102) rotate(0) scale(0.98)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#cfd2da" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#e4e6eb"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#cfd2da"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#cfd2da" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg></div>
-          <div class="scene"><svg viewBox="0 0 640 500" role="img" aria-label="A kitchen shelf with a bottle, books, a plant and two mugs. Only the two mugs are detected."><rect width="640" height="500" fill="#f6f6f7"/><path d="M420 0h220v500H300z" fill="#ededf0"/><rect y="222" width="640" height="16" fill="#c9ccd4"/><rect y="238" width="640" height="10" fill="#aaaeb9"/><rect y="446" width="640" height="16" fill="#c9ccd4"/><rect y="462" width="640" height="38" fill="#aaaeb9"/><rect x="40" y="72" width="30" height="150" fill="#3b3f4d"/><rect x="40" y="90" width="30" height="7" fill="#fff" opacity=".55"/><rect x="72" y="54" width="24" height="168" fill="#9a9fae"/><rect x="72" y="72" width="24" height="7" fill="#fff" opacity=".55"/><rect x="98" y="80" width="34" height="142" fill="#cfd2da"/><rect x="98" y="98" width="34" height="7" fill="#fff" opacity=".55"/><rect x="134" y="62" width="22" height="160" fill="#11131c"/><rect x="134" y="80" width="22" height="7" fill="#fff" opacity=".55"/><path d="M486 222l-12 -62h84l-12 62z" fill="#fff"/><path d="M526 222l6 -62h26l-12 62z" fill="#d9dbe1"/><g fill="#2f7a55"><path d="M514 162c-44 -14 -58 -54 -48 -86 34 12 52 44 48 86z"/><path d="M516 162c-6 -52 10 -92 34 -112 16 44 2 88 -34 112z" fill="#3c9468"/><path d="M518 162c22 -34 50 -44 78 -40 -8 30 -38 46 -78 40z"/></g><ellipse cx="322" cy="221" rx="58" ry="5" fill="#000" opacity=".14"/><g transform="translate(318 222) rotate(0) scale(1.24)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#7b8090" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#9a9fae"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#7b8090"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#7b8090" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g><ellipse cx="112" cy="445" rx="46" ry="5" fill="#000" opacity=".14"/><path d="M84 446V336q0 -22 16 -34V270h24v32q16 12 16 34v110z" fill="#3b3f4d"/><path d="M118 446V270h6v32q16 12 16 34v110z" fill="#282b36"/><rect x="84" y="356" width="56" height="44" fill="#fff"/><ellipse cx="286" cy="445" rx="74" ry="5" fill="#000" opacity=".12"/><path d="M212 384h148q-8 62 -48 62h-52q-40 0 -48 -62z" fill="#fff"/><path d="M300 446h12q40 0 48 -62h-34q0 44 -26 62z" fill="#d9dbe1"/><ellipse cx="500" cy="445" rx="70" ry="5" fill="#000" opacity=".14"/><g transform="translate(494 446) rotate(0) scale(1.5)"><path d="M34 -62c30 -4 34 44 -1 44" fill="none" stroke="#000" stroke-width="10"/><path d="M-38 -78V-10q0 10 10 10h56q10 0 10 -10V-78z" fill="#11131c"/><path d="M12 -78V0h16q10 0 10 -10V-78z" fill="#000"/><ellipse cx="0" cy="-78" rx="38" ry="9" fill="#fff" stroke="#000" stroke-width="3"/><ellipse cx="0" cy="-77" rx="30" ry="5.5" fill="#5a3420"/></g></svg><div class="box" style="left:41.1%;top:21.4%;width:21.9%;height:23.8%"><span>coffee mug</span></div><div class="box" style="left:67.0%;top:61.4%;width:25.9%;height:28.6%"><span>coffee mug</span></div></div>
-        </div></div>
-        <figcaption>Illustration: five example photos teach the counter a new object, and it finds it in a new scene.</figcaption>
+        <div data-demo="teach"></div>
+        <figcaption>A small working version of the idea, on drawings: a frozen MobileNet compares each object with five examples. The lab system finds the objects itself with SAM and YOLO, and works on photos.</figcaption>
       </figure>
       <div>
         <p class="kind">M.Sc. AI Engineering Lab, winter 2025</p>
@@ -162,17 +182,14 @@
         <div class="more"><a href="densenet-transformer.html">Read the case study</a></div>
       </div>
       <figure>
-        <div class="panel dark order">
-          <p>Standing up</p><svg viewBox="0 0 900 188" role="img" aria-label="Six frames of a figure rising from a chair."><g transform="translate(0 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-38.0 -39.0L-32.0 -92.0" stroke="#fff" stroke-width="19"/><path d="M-38.0 -39.0L2.0 -36.0" stroke="#fff" stroke-width="14"/><path d="M2.0 -36.0L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-32.0 -92.0L-20.0 -68.0" stroke="#a9adba" stroke-width="8"/><path d="M-20.0 -68.0L2.0 -50.0" stroke="#a9adba" stroke-width="7"/></g><circle cx="-27.0" cy="-114.0" r="12.5" fill="#fff"/></g></g><g transform="translate(152 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-34.5 -45.1L-13.8 -92.4" stroke="#fff" stroke-width="19"/><path d="M-34.5 -45.1L6.0 -35.6" stroke="#fff" stroke-width="14"/><path d="M6.0 -35.6L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-13.8 -92.4L1.2 -66.2" stroke="#a9adba" stroke-width="8"/><path d="M1.2 -66.2L12.5 -44.1" stroke="#a9adba" stroke-width="7"/></g><circle cx="-3.0" cy="-111.9" r="12.5" fill="#fff"/></g></g><g transform="translate(304 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-29.3 -52.1L-1.8 -96.6" stroke="#fff" stroke-width="19"/><path d="M-29.3 -52.1L7.8 -35.8" stroke="#fff" stroke-width="14"/><path d="M7.8 -35.8L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-1.8 -96.6L13.4 -69.0" stroke="#a9adba" stroke-width="8"/><path d="M13.4 -69.0L17.5 -43.9" stroke="#a9adba" stroke-width="7"/></g><circle cx="12.0" cy="-114.7" r="12.5" fill="#fff"/></g></g><g transform="translate(456 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-22.3 -60.1L4.2 -104.4" stroke="#fff" stroke-width="19"/><path d="M-22.3 -60.1L7.6 -36.4" stroke="#fff" stroke-width="14"/><path d="M7.6 -36.4L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M4.2 -104.4L16.4 -76.2" stroke="#a9adba" stroke-width="8"/><path d="M16.4 -76.2L17.1 -49.5" stroke="#a9adba" stroke-width="7"/></g><circle cx="17.8" cy="-122.5" r="12.5" fill="#fff"/></g></g><g transform="translate(608 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-13.5 -69.1L4.2 -115.8" stroke="#fff" stroke-width="19"/><path d="M-13.5 -69.1L5.4 -37.4" stroke="#fff" stroke-width="14"/><path d="M5.4 -37.4L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M4.2 -115.8L10.2 -87.8" stroke="#a9adba" stroke-width="8"/><path d="M10.2 -87.8L11.3 -60.9" stroke="#a9adba" stroke-width="7"/></g><circle cx="14.4" cy="-135.3" r="12.5" fill="#fff"/></g></g><g transform="translate(760 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-3.0 -79.0L-2.0 -131.0" stroke="#fff" stroke-width="19"/><path d="M-3.0 -79.0L1.0 -39.0" stroke="#fff" stroke-width="14"/><path d="M1.0 -39.0L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-2.0 -131.0L-5.0 -104.0" stroke="#a9adba" stroke-width="8"/><path d="M-5.0 -104.0L0.0 -78.0" stroke="#a9adba" stroke-width="7"/></g><circle cx="2.0" cy="-153.0" r="12.5" fill="#fff"/></g></g></svg>
-          <p>Sitting down</p><svg viewBox="0 0 900 188" role="img" aria-label="The same six frames in reverse order: the figure sits down."><g transform="translate(0 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-3.0 -79.0L-2.0 -131.0" stroke="#fff" stroke-width="19"/><path d="M-3.0 -79.0L1.0 -39.0" stroke="#fff" stroke-width="14"/><path d="M1.0 -39.0L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-2.0 -131.0L-5.0 -104.0" stroke="#a9adba" stroke-width="8"/><path d="M-5.0 -104.0L0.0 -78.0" stroke="#a9adba" stroke-width="7"/></g><circle cx="2.0" cy="-153.0" r="12.5" fill="#fff"/></g></g><g transform="translate(152 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-13.5 -69.1L4.2 -115.8" stroke="#fff" stroke-width="19"/><path d="M-13.5 -69.1L5.4 -37.4" stroke="#fff" stroke-width="14"/><path d="M5.4 -37.4L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M4.2 -115.8L10.2 -87.8" stroke="#a9adba" stroke-width="8"/><path d="M10.2 -87.8L11.3 -60.9" stroke="#a9adba" stroke-width="7"/></g><circle cx="14.4" cy="-135.3" r="12.5" fill="#fff"/></g></g><g transform="translate(304 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-22.3 -60.1L4.2 -104.4" stroke="#fff" stroke-width="19"/><path d="M-22.3 -60.1L7.6 -36.4" stroke="#fff" stroke-width="14"/><path d="M7.6 -36.4L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M4.2 -104.4L16.4 -76.2" stroke="#a9adba" stroke-width="8"/><path d="M16.4 -76.2L17.1 -49.5" stroke="#a9adba" stroke-width="7"/></g><circle cx="17.8" cy="-122.5" r="12.5" fill="#fff"/></g></g><g transform="translate(456 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-29.3 -52.1L-1.8 -96.6" stroke="#fff" stroke-width="19"/><path d="M-29.3 -52.1L7.8 -35.8" stroke="#fff" stroke-width="14"/><path d="M7.8 -35.8L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-1.8 -96.6L13.4 -69.0" stroke="#a9adba" stroke-width="8"/><path d="M13.4 -69.0L17.5 -43.9" stroke="#a9adba" stroke-width="7"/></g><circle cx="12.0" cy="-114.7" r="12.5" fill="#fff"/></g></g><g transform="translate(608 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-34.5 -45.1L-13.8 -92.4" stroke="#fff" stroke-width="19"/><path d="M-34.5 -45.1L6.0 -35.6" stroke="#fff" stroke-width="14"/><path d="M6.0 -35.6L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-13.8 -92.4L1.2 -66.2" stroke="#a9adba" stroke-width="8"/><path d="M1.2 -66.2L12.5 -44.1" stroke="#a9adba" stroke-width="7"/></g><circle cx="-3.0" cy="-111.9" r="12.5" fill="#fff"/></g></g><g transform="translate(760 0)"><rect width="140" height="188" rx="4" fill="#2c303c"/><g transform="translate(84 170)"><g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g><g stroke-linecap="round" fill="none"><path d="M-38.0 -39.0L-32.0 -92.0" stroke="#fff" stroke-width="19"/><path d="M-38.0 -39.0L2.0 -36.0" stroke="#fff" stroke-width="14"/><path d="M2.0 -36.0L0.0 0.0" stroke="#fff" stroke-width="11"/><path d="M0.0 0.0L14 2" stroke="#fff" stroke-width="8"/><path d="M-32.0 -92.0L-20.0 -68.0" stroke="#a9adba" stroke-width="8"/><path d="M-20.0 -68.0L2.0 -50.0" stroke="#a9adba" stroke-width="7"/></g><circle cx="-27.0" cy="-114.0" r="12.5" fill="#fff"/></g></g></svg>
-        </div>
-        <figcaption>Illustration: the same six frames, in opposite order.</figcaption>
+        <div data-demo="order"></div>
+        <figcaption>Illustration: the same six frames in a different order.</figcaption>
       </figure>
     </article>
 
     <article class="proj split flip">
       <figure>
-        <div class="panel tint"><svg viewBox="0 0 760 450" role="img" aria-label="Illustration of a camera connected by ribbon cable to an NVIDIA Jetson Nano board."><defs><linearGradient id="hs" x2="1"><stop stop-color="#f6f6f7"/><stop offset="1" stop-color="#bcc0ca"/></linearGradient></defs><path d="M150 262C230 262 210 190 330 190" fill="none" stroke="#11131c" stroke-width="42" opacity=".22" transform="translate(6 12)"/><path d="M150 262C230 262 210 190 330 190" fill="none" stroke="#fafafa" stroke-width="42"/><path d="M150 249C224 249 204 177 330 177M150 262C230 262 210 190 330 190M150 275C236 275 216 203 330 203" fill="none" stroke="#b4b8c3" stroke-width="2"/><rect x="34" y="182" width="140" height="160" rx="8" fill="#11131c" opacity=".22"/><rect x="26" y="172" width="140" height="160" rx="8" fill="#17443a"/><rect x="26" y="172" width="140" height="8" rx="4" fill="#2a6b5c"/><circle cx="40" cy="186" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="152" cy="186" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="40" cy="318" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="152" cy="318" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><rect x="54" y="206" width="84" height="84" rx="6" fill="#11131c"/><circle cx="96" cy="248" r="33" fill="#262932"/><circle cx="96" cy="248" r="24" fill="#0a0c14"/><circle cx="96" cy="248" r="13" fill="#3b4150"/><path d="M80 238a20 20 0 0 1 16 -10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/><rect x="312" y="50" width="420" height="352" rx="10" fill="#11131c" opacity=".22"/><rect x="302" y="38" width="420" height="352" rx="10" fill="#17443a"/><rect x="302" y="38" width="420" height="8" rx="4" fill="#2a6b5c"/><circle cx="320" cy="58" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="704" cy="58" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="320" cy="370" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="704" cy="370" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><rect x="314" y="164" width="18" height="54" fill="#f3f3f1"/><rect x="326" y="164" width="8" height="54" fill="#11131c"/><rect x="672" y="92" width="32" height="226" fill="#11131c"/><circle cx="681" cy="103.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="103.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="115.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="115.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="128.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="128.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="141.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="141.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="154.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="154.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="167.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="167.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="179.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="179.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="192.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="192.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="205.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="205.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="218.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="218.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="231.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="231.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="243.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="243.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="256.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="256.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="269.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="269.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="282.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="282.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="295.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="295.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="307.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="307.8" r="3.4" fill="#e6c46a"/><rect x="372" y="78" width="280" height="196" rx="4" fill="#0f2e27"/><rect x="394" y="90" width="236" height="172" fill="#80848f"/><rect x="397.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="412.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="428.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="443.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="459.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="475.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="490.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="506.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="521.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="537.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="553.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="568.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="584.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="599.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="615.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="394" y="168" width="236" height="16" fill="#80848f"/><g fill="#dcdee3" stroke="#8f939e" stroke-width="2"><rect x="340" y="326" width="40" height="76"/><rect x="396" y="322" width="74" height="84"/><rect x="484" y="334" width="52" height="68"/><rect x="550" y="316" width="58" height="92"/><rect x="620" y="316" width="58" height="92"/></g><rect x="348" y="390" width="24" height="8" fill="#11131c"/><rect x="406" y="388" width="54" height="13" fill="#11131c"/><rect x="492" y="390" width="36" height="7" fill="#11131c"/><rect x="556" y="392" width="46" height="9" fill="#5f6473"/><rect x="626" y="392" width="46" height="9" fill="#5f6473"/><rect x="342" y="240" width="14" height="22" fill="#0b1f1a"/><rect x="342" y="270" width="22" height="12" fill="#0b1f1a"/><rect x="384" y="290" width="34" height="16" fill="#0b1f1a"/><rect x="440" y="288" width="16" height="20" fill="#0b1f1a"/><rect x="478" y="292" width="46" height="12" fill="#0b1f1a"/><rect x="546" y="288" width="20" height="16" fill="#0b1f1a"/></svg></div>
+        <div class="panel tint jetson"><svg viewBox="0 0 760 450" role="img" aria-label="Illustration of a camera connected by ribbon cable to an NVIDIA Jetson Nano board."><defs><linearGradient id="hs" x2="1"><stop stop-color="#f6f6f7"/><stop offset="1" stop-color="#bcc0ca"/></linearGradient></defs><path d="M150 262C230 262 210 190 330 190" fill="none" stroke="#11131c" stroke-width="42" opacity=".22" transform="translate(6 12)"/><path d="M150 262C230 262 210 190 330 190" fill="none" stroke="#fafafa" stroke-width="42"/><path d="M150 249C224 249 204 177 330 177M150 262C230 262 210 190 330 190M150 275C236 275 216 203 330 203" fill="none" stroke="#b4b8c3" stroke-width="2"/><rect x="34" y="182" width="140" height="160" rx="8" fill="#11131c" opacity=".22"/><rect x="26" y="172" width="140" height="160" rx="8" fill="#17443a"/><rect x="26" y="172" width="140" height="8" rx="4" fill="#2a6b5c"/><circle cx="40" cy="186" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="152" cy="186" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="40" cy="318" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><circle cx="152" cy="318" r="6" fill="#0c241f" stroke="#d9b45b" stroke-width="3"/><rect x="54" y="206" width="84" height="84" rx="6" fill="#11131c"/><circle cx="96" cy="248" r="33" fill="#262932"/><circle cx="96" cy="248" r="24" fill="#0a0c14"/><circle cx="96" cy="248" r="13" fill="#3b4150"/><path d="M80 238a20 20 0 0 1 16 -10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/><rect x="312" y="50" width="420" height="352" rx="10" fill="#11131c" opacity=".22"/><rect x="302" y="38" width="420" height="352" rx="10" fill="#17443a"/><rect x="302" y="38" width="420" height="8" rx="4" fill="#2a6b5c"/><circle cx="320" cy="58" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="704" cy="58" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="320" cy="370" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><circle cx="704" cy="370" r="8" fill="#dfe1e6" stroke="#d9b45b" stroke-width="4"/><rect x="314" y="164" width="18" height="54" fill="#f3f3f1"/><rect x="326" y="164" width="8" height="54" fill="#11131c"/><rect x="672" y="92" width="32" height="226" fill="#11131c"/><circle cx="681" cy="103.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="103.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="115.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="115.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="128.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="128.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="141.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="141.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="154.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="154.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="167.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="167.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="179.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="179.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="192.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="192.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="205.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="205.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="218.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="218.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="231.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="231.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="243.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="243.8" r="3.4" fill="#e6c46a"/><circle cx="681" cy="256.6" r="3.4" fill="#e6c46a"/><circle cx="695" cy="256.6" r="3.4" fill="#e6c46a"/><circle cx="681" cy="269.4" r="3.4" fill="#e6c46a"/><circle cx="695" cy="269.4" r="3.4" fill="#e6c46a"/><circle cx="681" cy="282.2" r="3.4" fill="#e6c46a"/><circle cx="695" cy="282.2" r="3.4" fill="#e6c46a"/><circle cx="681" cy="295.0" r="3.4" fill="#e6c46a"/><circle cx="695" cy="295.0" r="3.4" fill="#e6c46a"/><circle cx="681" cy="307.8" r="3.4" fill="#e6c46a"/><circle cx="695" cy="307.8" r="3.4" fill="#e6c46a"/><rect x="372" y="78" width="280" height="196" rx="4" fill="#0f2e27"/><rect x="394" y="90" width="236" height="172" fill="#80848f"/><rect x="397.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="412.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="428.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="443.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="459.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="475.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="490.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="506.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="521.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="537.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="553.0" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="568.6" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="584.2" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="599.8" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="615.4" y="90" width="10.5" height="172" fill="url(#hs)"/><rect x="394" y="168" width="236" height="16" fill="#80848f"/><g fill="#dcdee3" stroke="#8f939e" stroke-width="2"><rect x="340" y="326" width="40" height="76"/><rect x="396" y="322" width="74" height="84"/><rect x="484" y="334" width="52" height="68"/><rect x="550" y="316" width="58" height="92"/><rect x="620" y="316" width="58" height="92"/></g><rect x="348" y="390" width="24" height="8" fill="#11131c"/><rect x="406" y="388" width="54" height="13" fill="#11131c"/><rect x="492" y="390" width="36" height="7" fill="#11131c"/><rect x="556" y="392" width="46" height="9" fill="#5f6473"/><rect x="626" y="392" width="46" height="9" fill="#5f6473"/><rect x="342" y="240" width="14" height="22" fill="#0b1f1a"/><rect x="342" y="270" width="22" height="12" fill="#0b1f1a"/><rect x="384" y="290" width="34" height="16" fill="#0b1f1a"/><rect x="440" y="288" width="16" height="20" fill="#0b1f1a"/><rect x="478" y="292" width="46" height="12" fill="#0b1f1a"/><rect x="546" y="288" width="20" height="16" fill="#0b1f1a"/></svg></div>
         <figcaption>Illustration: a camera wired straight to the Jetson Nano, with no server in between.</figcaption>
       </figure>
       <div>
@@ -262,6 +279,7 @@
     <p>I'm based in Passau and open to opportunities across Germany. If you're working on computer vision, video understanding, or getting models onto real hardware, I'd be glad to hear from you.</p>
     <div class="row">
       <a class="btn solid" href="mailto:chandrakiranteja@gmail.com">chandrakiranteja@gmail.com</a>
+      <button class="btn" type="button" id="copyMail">Copy email</button>
       <a class="btn" href="ChandraKiranTeja_Resume.pdf" target="_blank" rel="noopener">Download CV</a>
       <a class="btn" href="https://www.linkedin.com/in/chandrakiranteja/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/ckteja" target="_blank" rel="noopener">GitHub</a>
@@ -272,6 +290,7 @@
 
 <footer class="foot"><div class="wrap"><span>© 2026 Chandra Kiran Teja</span><nav aria-label="Footer"><a href="#top">Back to top</a></nav></div></footer>
 
+<script src="demos.js"></script>
 <script src="home.js"></script>
 <script>
 /* ---- analytics: cookieless, no personal data, no consent banner needed ----
@@ -308,180 +327,5 @@
   },true);
 })();
 </script>
-<script>
-/* ---- lighting: the ambient source follows the playhead, the cursor is a
-        torch, and the top bar can be scrubbed ---------------------------- */
-(function(){
-  var mq=window.matchMedia?function(q){return window.matchMedia(q).matches;}:function(){return false;};
-  var reduce=mq('(prefers-reduced-motion: reduce)');
-  var fine=mq('(hover:hover) and (pointer:fine)');
-
-  /* read the frames off the page rather than keeping a second list in sync */
-  var SECS=[].slice.call(document.querySelectorAll('main > section[id]')).map(function(s){
-    var n=s.querySelector('.marker .fname');
-    return {el:s,name:n?n.textContent.trim():s.id};
-  });
-  /* Which frame is current at a given scroll top. Same 140px line and same
-     bottom-of-page rule the filmstrip already uses, so the light, the TRACK
-     label and the lit cell all change at the same moment.
-     -1 means "above the first frame", i.e. still on the masthead. */
-  var LINE=140;
-  function frameAt(top,atBottom){
-    var y=top+LINE, i=-1, k;
-    for(k=0;k<SECS.length;k++){ if(SECS[k].el.offsetTop<=y) i=k; }
-    /* the last frame sits below max scroll, so the bottom counts as reaching it */
-    if(atBottom) i=SECS.length-1;
-    return i;
-  }
-  function atBottom(){
-    return window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2;
-  }
-
-  /* ---- 1. ambient wash ------------------------------------------------
-     One source per frame. Warm where the work is physical, cooler where
-     it is academic. Alpha never exceeds .060: see the note in the CSS. */
-  var GRADES=[
-    {c:'226,163,62', a:.052, x:'22%', y:'-8%'},  /* masthead  */
-    {c:'230,170,80', a:.048, x:'16%', y:'-4%'},  /* 01 about  */
-    {c:'226,163,62', a:.060, x:'80%', y:'-2%'},  /* 02 venture, the build */
-    {c:'116,146,190',a:.052, x:'14%', y:'0%' },  /* 03 research, cooler   */
-    {c:'226,163,62', a:.058, x:'50%', y:'-6%'},  /* 04 demo, centre stage */
-    {c:'222,158,70', a:.054, x:'76%', y:'-2%'},  /* 05 work    */
-    {c:'126,150,180',a:.048, x:'20%', y:'0%' },  /* 06 skills  */
-    {c:'206,160,96', a:.044, x:'72%', y:'-2%'},  /* 07 experience */
-    {c:'226,163,62', a:.056, x:'42%', y:'4%' }   /* 08 contact */
-  ];
-  var amb=document.getElementById('amb');
-  var layers=amb?[].slice.call(amb.querySelectorAll('i')):[];
-  var live=0, shown=-1;
-  function wash(i){
-    if(layers.length<2||i===shown) return;
-    shown=i;
-    var g=GRADES[Math.max(0,Math.min(GRADES.length-1,i))];
-    var next=layers[live^1];
-    next.style.backgroundImage='radial-gradient(130% 80% at '+g.x+' '+g.y+
-      ',rgba('+g.c+','+g.a+') 0%,rgba('+g.c+',0) 64%)';
-    layers[live].classList.remove('on');
-    next.classList.add('on');
-    live^=1;
-  }
-  if(layers.length>1){
-    var rafW=null;
-    var washTick=function(){
-      if(rafW) return;
-      rafW=requestAnimationFrame(function(){
-        rafW=null;
-        wash(frameAt(window.scrollY,atBottom())+1);
-      });
-    };
-    window.addEventListener('scroll',washTick,{passive:true});
-    window.addEventListener('resize',washTick);
-    washTick();
-  }
-
-  /* ---- 4. torch -------------------------------------------------------
-     Writes the pointer position into --mx/--my for the CSS to light.
-     One rAF per frame regardless of how fast the mouse moves. */
-  if(fine&&!reduce&&document.documentElement.classList.contains('js')){
-    var cards=[].slice.call(document.querySelectorAll('.proj,.skill,.role,.frame,.telem'));
-    var want=null,rafT=null;
-    var paint=function(){
-      rafT=null;
-      if(!want) return;
-      want.el.style.setProperty('--mx',want.x+'px');
-      want.el.style.setProperty('--my',want.y+'px');
-      want=null;
-    };
-    cards.forEach(function(el){
-      el.addEventListener('pointermove',function(e){
-        if(e.pointerType&&e.pointerType!=='mouse') return;
-        var r=el.getBoundingClientRect();
-        want={el:el,x:Math.round(e.clientX-r.left),y:Math.round(e.clientY-r.top)};
-        if(!rafT) rafT=requestAnimationFrame(paint);
-      },{passive:true});
-    });
-  }
-
-  /* ---- 5. scrubbing the playhead --------------------------------------
-     Click or drag the progress bar to seek, with the section name under
-     the cursor. */
-  var scrub=document.getElementById('scrub'), tip=document.getElementById('scrubTip');
-  var tipSec=document.getElementById('stipSec');
-  if(scrub&&tip&&fine){
-    var span=function(){ return Math.max(1,document.documentElement.scrollHeight-window.innerHeight); };
-    var fracOf=function(x){ return Math.max(0,Math.min(1,x/Math.max(1,window.innerWidth))); };
-    var dragging=false;
-
-    function readout(x){
-      var f=fracOf(x);
-      var i=frameAt(f*span(),f>=0.999);
-      tipSec.textContent=i<0?'Top':SECS[i].name;
-      /* keep the whole tag on screen at both ends */
-      tip.style.left=Math.round(Math.max(64,Math.min(window.innerWidth-64,x)))+'px';
-      tip.classList.add('on');
-    }
-    /* scrubbing is instant by design: a scrubber that eases is a scrollbar
-       that lies about where you are */
-    function seek(x){ window.scrollTo({top:fracOf(x)*span(),behavior:'auto'}); }
-    function stop(e){
-      if(!dragging) return;
-      dragging=false; scrub.classList.remove('drag');
-      if(e&&e.pointerId!=null){ try{ scrub.releasePointerCapture(e.pointerId); }catch(err){} }
-      tip.classList.remove('on');
-    }
-
-    scrub.addEventListener('pointerenter',function(e){ readout(e.clientX); });
-    scrub.addEventListener('pointermove',function(e){
-      readout(e.clientX);
-      if(dragging) seek(e.clientX);
-    });
-    scrub.addEventListener('pointerleave',function(){ if(!dragging) tip.classList.remove('on'); });
-    scrub.addEventListener('pointerdown',function(e){
-      if(e.button!==0) return;
-      dragging=true; scrub.classList.add('drag');
-      try{ scrub.setPointerCapture(e.pointerId); }catch(err){}
-      seek(e.clientX); readout(e.clientX);
-      e.preventDefault();
-    });
-    scrub.addEventListener('pointerup',stop);
-    scrub.addEventListener('pointercancel',stop);
-  }
-})();
-</script>
-
-<script>
-/* The masthead eyebrow resolves out of noise once, on load: a label
-   settling the way a readout settles. The real text is already in the
-   markup, so with JS off or reduced motion on, it is simply there. */
-(function(){
-  var el = document.querySelector('.masthead .eyebrow');
-  if(!el) return;
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  var text = el.textContent;
-  var noise = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#%&<>/\\=+*';
-  var settled = 0;                 // characters resolved so far
-  var frame = 0;
-  var PER_CHAR = 1.6;              // frames each character takes to settle
-
-  el.style.minHeight = el.offsetHeight + 'px';
-
-  function tick(){
-    var out = '';
-    for(var i = 0; i < text.length; i++){
-      var ch = text.charAt(i);
-      if(i < settled || ch === ' '){ out += ch; }
-      else { out += noise.charAt((Math.random() * noise.length) | 0); }
-    }
-    el.textContent = out;
-    frame++;
-    settled = Math.floor(frame / PER_CHAR);
-    if(settled <= text.length){ requestAnimationFrame(tick); }
-    else { el.textContent = text; el.style.minHeight = ''; }
-  }
-  setTimeout(function(){ requestAnimationFrame(tick); }, 240);
-})();
-</script>
-
 </body>
 </html>
