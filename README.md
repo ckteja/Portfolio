@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript. No build step and no dependencies to install.
 |---|---|
 | `index.html` | Homepage |
 | `densenet-transformer.html`, `few-shot-object-counter.html`, `edge-detection.html` | Case studies |
-| `site.css` | Shared design: colours, type, layout, light and dark themes |
+| `site.css` | Shared design: colours, type, layout |
 | `demos.js` | Interactive figures shared with the case studies: teach an object, frame order |
 | `home.js` | Homepage only: live detector, wall-test chart, hiring tabs, menu, citations |
 | `404.html` | Self-contained, because it is served at any depth |
@@ -18,9 +18,11 @@ Plain HTML, CSS and JavaScript. No build step and no dependencies to install.
 
 ## Design rules
 
-- **Coral means a model found it.** A detection, a taught class, a wall over its
+- **Orange means a model found it.** A detection, a taught class, a wall over its
   limit. It is never used for buttons, headings or decoration.
-- **Black is the opening and closing ground** of each page, whichever theme is on.
+- **Sections alternate black and cream**, from the opening to the footer. Add the class
+  `field` to make a section black; case studies alternate by themselves. There is one
+  theme, also on devices in dark mode.
 - **Pictures show the work.** The hero boxes are the detector's recorded output,
   the i-Brick chart is a real recorded test, and drawings are captioned as
   illustrations.

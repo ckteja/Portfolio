@@ -7,7 +7,7 @@
   var ctx=cv.getContext('2d'), stage=$('dmStage'), vid=$('dmVideo'), portrait=$('heroImg'),
       elRun=$('dmRun'), elCam=$('dmCam'), elPick=$('dmPick'), elFile=$('dmFile'),
       elStatus=$('dmStatus'), elRead=$('dmRead');
-  var FOUND='#ff6b3d', INK='#11131c';
+  var FOUND='#f4511e', INK='#16130e';
   var SAVED=[{bbox:[19.3,131.8,500.5,511.6],class:'person',score:.708},
              {bbox:[6.7,1.5,141.7,201.8],class:'person',score:.504}];
   var img=null, model=null, busy=false, live=false, stream=null, lastT=0, fps=0;

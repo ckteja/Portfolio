@@ -41,7 +41,7 @@ window.onSeen=function(el,fn){
     bottle:function(c,d){ return '<path d="M-28 0V-110q0 -22 16 -34V-176h24v32q16 12 16 34V0z" fill="'+c+'"/><path d="M6 0V-176h6v32q16 12 16 34V0z" fill="'+d+'"/><rect x="-28" y="-90" width="56" height="44" fill="#fff"/>'; }
   };
   /* body, shade, backdrop */
-  var PAL=[['#5f6473','#474b58','#e4e6eb'],['#fff','#cdd0d8','#b9bcc6'],['#11131c','#000','#dfe1e6'],['#9a9fae','#7b8090','#f4f4f5'],['#e4e6eb','#cfd2da','#3b3f4d']];
+  var PAL=[['#6b6355','#50493d','#ece5d6'],['#fff','#d8cfbd','#c4baa6'],['#16130e','#000','#e6decd'],['#a89e8b','#8a8070','#f8f3e8'],['#ece5d6','#d9d0be','#3d3830']];
   var POSE={mug:[[80,96,.92,0],[78,98,.8,-9],[78,100,1.02,0],[76,92,.68,7],[76,102,.98,0]],
             bottle:[[80,104,.54,0],[80,104,.48,-8],[80,107,.57,0],[80,102,.42,7],[80,106,.55,0]],
             plant:[[74,104,.54,0],[74,104,.46,-7],[72,107,.57,0],[76,100,.42,6],[73,106,.55,0]]};
@@ -56,10 +56,10 @@ window.onSeen=function(el,fn){
   var EXT={mug:[-44,-93,113,96],bottle:[-34,-182,68,186],plant:[-54,-178,136,182]};
   function boxOf(o){ var e=EXT[o[0]], s=o[3]; return e?[o[1]+e[0]*s,o[2]+e[1]*s,e[2]*s,e[3]*s]:o.slice(1); }
   function scene(){
-    var o=SVG+'viewBox="0 0 640 500" width="1280" height="1000" role="img" aria-label="Two kitchen shelves with books, a bowl, two mugs, two plants and two bottles."><rect width="640" height="500" fill="#f6f6f7"/><path d="M420 0h220v500H300z" fill="#ededf0"/><rect y="222" width="640" height="16" fill="#c9ccd4"/><rect y="238" width="640" height="10" fill="#aaaeb9"/><rect y="446" width="640" height="16" fill="#c9ccd4"/><rect y="462" width="640" height="38" fill="#aaaeb9"/>';
-    [[40,30,150,'#3b3f4d'],[72,24,168,'#9a9fae'],[98,34,142,'#cfd2da'],[134,22,160,'#11131c']].forEach(function(b){
+    var o=SVG+'viewBox="0 0 640 500" width="1280" height="1000" role="img" aria-label="Two kitchen shelves with books, a bowl, two mugs, two plants and two bottles."><rect width="640" height="500" fill="#fcf9f1"/><path d="M420 0h220v500H300z" fill="#f5efe1"/><rect y="222" width="640" height="16" fill="#d0c5af"/><rect y="238" width="640" height="10" fill="#b5a991"/><rect y="446" width="640" height="16" fill="#d0c5af"/><rect y="462" width="640" height="38" fill="#b5a991"/>';
+    [[40,30,150,'#3d3830'],[72,24,168,'#a89e8b'],[98,34,142,'#d9d0be'],[134,22,160,'#16130e']].forEach(function(b){
       o+='<rect x="'+b[0]+'" y="'+(222-b[2])+'" width="'+b[1]+'" height="'+b[2]+'" fill="'+b[3]+'"/><rect x="'+b[0]+'" y="'+(240-b[2])+'" width="'+b[1]+'" height="7" fill="#fff" opacity=".55"/>'; });
-    o+='<path d="M141 384h148q-8 62 -48 62h-52q-40 0 -48 -62z" fill="#fff"/><path d="M229 446h12q40 0 48 -62h-34q0 44 -26 62z" fill="#d9dbe1"/>';
+    o+='<path d="M141 384h148q-8 62 -48 62h-52q-40 0 -48 -62z" fill="#fff"/><path d="M229 446h12q40 0 48 -62h-34q0 44 -26 62z" fill="#e0d7c5"/>';
     OBJ.forEach(function(k){ if(ART[k[0]]) o+='<ellipse cx="'+k[1]+'" cy="'+(k[2]-1)+'" rx="'+44*k[3]+'" ry="5" opacity=".13"/>'+g(k[1],k[2],k[3],0,ART[k[0]](PAL[k[4]][0],PAL[k[4]][1])); });
     return o+'</svg>';
   }
@@ -81,7 +81,7 @@ window.onSeen=function(el,fn){
   function kind(){ return q('.seg input:checked').value; }
   function say(t){ out.textContent=t; }
 
-  var SAVED={mug:[.72,.8,.97,.72,.72,.74,.74,.94],plant:[.61,.71,.69,.97,.71,.75,.97,.64],bottle:[.81,.92,.7,.76,.94,.72,.76,.66]};
+  var SAVED={mug:[.69,.78,.97,.7,.71,.73,.71,.95],plant:[.6,.69,.67,.97,.72,.76,.97,.62],bottle:[.8,.9,.69,.74,.94,.7,.74,.64]};
   function tiles(k){ given.innerHTML=''; for(var i=0;i<5;i++) given.insertAdjacentHTML('beforeend','<div>'+tile(k,i)+'</div>'); }
   function mark(i,score,k){
     var b=boxOf(OBJ[i]), hit=score>=MATCH, d=document.createElement('div'), s=document.createElement('span');
@@ -233,17 +233,17 @@ window.onSeen=function(el,fn){
   function at(k,u){ return [0,1].map(function(i){ var a=J[k][0][i],b=J[k][1][i],c=J[k][2][i]; return (2*(u-.5)*(u-1)*a-4*u*(u-1)*b+2*u*(u-.5)*c).toFixed(1); }).join(' '); }
   function seg(a,b,w,c){ return '<path d="M'+a+'L'+b+'" stroke="'+c+'" stroke-width="'+w+'"/>'; }
   function body(u){
-    var f='#fff', m='#a9adba', p={}; for(var k in J) p[k]=at(k,u);
+    var f='#fff', m='#b5ab99', p={}; for(var k in J) p[k]=at(k,u);
     var h=p.head.split(' ');
     return '<g stroke-linecap="round" fill="none">'+seg(p.hip,p.sh,19,f)+seg(p.hip,p.knee,14,f)+seg(p.knee,p.ankle,11,f)+seg(p.ankle,'14 2',8,f)+seg(p.sh,p.elb,8,m)+seg(p.elb,p.hand,7,m)+'</g><circle cx="'+h[0]+'" cy="'+h[1]+'" r="12.5" fill="'+f+'"/>';
   }
-  var CHAIR='<g stroke="#7f8494" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g>';
+  var CHAIR='<g stroke="#8c8271" stroke-width="5" fill="none"><path d="M-66 4V-28H-20V4M-66 -28V-84"/></g>';
   var MODES={fwd:{us:[0,.2,.4,.6,.8,1],say:'Standing up'},back:{us:[1,.8,.6,.4,.2,0],say:'Sitting down'},mix:{us:[.6,0,1,.2,.8,.4],say:'No action at all'}};
   root.innerHTML='<div class="panel dark order">'+
     '<div class="lab-bar"><fieldset class="seg"><legend class="sr-only">Order of the frames</legend>'+
       [['fwd','Forwards'],['back','Backwards'],['mix','Shuffled']].map(function(m,i){ return '<label><input type="radio" name="order" value="'+m[0]+'"'+(i?'':' checked')+'><span>'+m[1]+'</span></label>'; }).join('')+
     '</fieldset><button class="btn" type="button">Play</button></div>'+
-    '<div class="play"><svg viewBox="-110 -178 220 190" role="img" aria-label="A figure moving between sitting on a chair and standing."><path d="M-110 6H110" stroke="#3b3f4d" stroke-width="3"/>'+CHAIR+'<g class="who"></g></svg>'+
+    '<div class="play"><svg viewBox="-110 -178 220 190" role="img" aria-label="A figure moving between sitting on a chair and standing."><path d="M-110 6H110" stroke="#3d3830" stroke-width="3"/>'+CHAIR+'<g class="who"></g></svg>'+
       '<dl><div><dt>Each frame alone</dt><dd>Someone near a chair</dd></div><div><dt>In this order</dt><dd class="ans" role="status"></dd></div></dl></div>'+
     '<div class="film" aria-hidden="true"></div></div>';
   var who=root.querySelector('.who'), film=root.querySelector('.film'), ans=root.querySelector('.ans'), btn=root.querySelector('.btn'), us, raf=0;
